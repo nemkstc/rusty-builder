@@ -10,8 +10,9 @@ This project serves as a starting point for Rust applications that need to be bu
 
 - Simple "Hello World" Rust application
 - Automated builds for multiple platforms:
-  - Linux (x86_64)
-  - Windows (x86_64)
+  - Linux x86_64
+  - Linux ARM64 (aarch64)
+  - Windows x86_64
   - macOS Intel (x86_64)
   - macOS Apple Silicon (ARM64)
 - Continuous Integration on every push/pull request
@@ -54,7 +55,8 @@ The `release.yml` workflow triggers when you push a version tag (e.g., `v1.0.0`)
 ### Downloading Binaries
 
 Users can download pre-built binaries from the [Releases](../../releases) page:
-- `rusty-builder-linux-x86_64` - for Linux
+- `rusty-builder-linux-x86_64` - for Linux x86_64
+- `rusty-builder-linux-aarch64` - for Linux ARM64
 - `rusty-builder-windows-x86_64.exe` - for Windows
 - `rusty-builder-macos-x86_64` - for Intel Macs
 - `rusty-builder-macos-aarch64` - for Apple Silicon Macs
